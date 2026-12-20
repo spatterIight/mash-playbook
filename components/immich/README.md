@@ -167,10 +167,14 @@ postgres_container_image_suffix: ""
 # - run `--tags=upgrade-postgres`
 # - clean up:
 #   - remove the variable override for the old Postgres version (e.g. `postgres_container_image_vXX_version`)
-#   -adjust `postgres_allowed_versions_custom` to only contain the new Postgres version
-postgres_allowed_versions_custom: [18]
+#   - adjust `postgres_allowed_versions_custom` to only contain the new Postgres version
+postgres_allowed_versions_custom: [19]
 
-postgres_container_image_v18_version: 18-vectorchord0.5.3-pgvector0.8.1
+postgres_container_image_v19_version: 19-vectorchord1.5.0-pgvector0.8.7
+
+# Since v19, the Immich/Postgres image creates new databases in a version-specific subdirectory (e.g. `data/19`).
+# This makes the Postgres role move them to where it expects them.
+postgres_data_relocate_nested_cluster_enabled: true
 
 postgres_initdb_args_list_custom:
   - "--data-checksums"
@@ -372,9 +376,6 @@ immich_machine_learning_hardware_acceleration: openvino
 ```
 
 💡 For Intel-based CPUs with an integrated GPU, set this to `openvino`.
-
-> [!WARNING]
-> Hardware-acceleration-enabled machine-learning images appear to be missing for some platforms (like `rocm`), so you may not have much luck with this setting. See: [Missing hardware-accelerated container image tags for machine-learning for some platforms #24533](https://github.com/immich-app/immich/issues/24533).
 
 💡 Defaults are generally fine, but you may also wish to tweak [Machine Learning settings](#adjusting-machine-learning-settings) after installation.
 
