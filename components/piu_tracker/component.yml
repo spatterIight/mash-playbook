@@ -1,6 +1,15 @@
+# SPDX-FileCopyrightText: 2023 Slavi Pantaleev
+# SPDX-FileCopyrightText: 2026 spatterlight
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 ---
 
 description: A score tracker for Pump It Up
+docs:
+  name: pump-it-up-tracker
+  url: https://github.com/spatterIight/pump-it-up-tracker
+  section: foss
 activation_prefix: piu_tracker_
 
 # Entries added to other components' lists, while those components are in use
