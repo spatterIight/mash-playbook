@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## 2026-12-28
+
+### Wazuh 5 requires a new installation
+
+If you use Wazuh, note that version 5 cannot use the data of 4.x. The playbook stops before changing anything if it finds data of 4.x. To move to version 5, follow the [upgrade guide](https://github.com/mother-of-all-self-hosting/ansible-role-wazuh/blob/main/docs/configuring-wazuh.md#upgrading-from-wazuh-4x):
+
+- Set the new passwords and the encryption key, as described in the [documentation](components/wazuh/README.md#configuration), and remove the variables which no longer exist
+- Replace all agents with 5.x agents. They connect to port `1517` instead of `1514` and `1515`, so adjust your firewall if necessary
+
 ## 2026-12-17
 
 ### The SSH role no longer looks for authorized keys in `/var/ssh/%u` by default
