@@ -57,7 +57,7 @@ wazuh_enabled: true
 
 wazuh_hostname: wazuh.example.com
 
-# Generate with: for i in 1 2 3 4 5; do echo "$(pwgen -s 40 1)-Aa1"; done
+# Generate with: pwgen -s 63 5 (add at least one of .,_+:@%^=~- to each)
 wazuh_indexer_admin_password: ""
 wazuh_indexer_kibanaserver_password: ""
 wazuh_manager_indexer_password: ""
