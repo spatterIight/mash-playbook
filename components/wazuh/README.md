@@ -67,6 +67,9 @@ wazuh_manager_api_internal_client_password: ""
 # The port that agents connect to
 wazuh_manager_agent_https_host_bind_port: 1517
 
+# The secret of the token that agents enroll with. Generate with: pwgen -s 16 1
+wazuh_manager_enrollment_token_secret: ""
+
 ########################################################################
 #                                                                      #
 # /wazuh                                                               #
