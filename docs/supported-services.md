@@ -232,7 +232,7 @@ Below is an exhaustive list of the free and open-source software for self-hostin
 | [Promtail](https://grafana.com/docs/loki/latest/send-data/promtail/) | Agent which ships local logs to a Grafana Loki instance | [Link](../components/promtail/README.md) |
 | [Prowlarr](https://prowlarr.com/) | An indexer manager/proxy for Usenet and BitTorrent users | [Link](../components/prowlarr/README.md) |
 | [PruneMate](https://github.com/anoniemerd/PruneMate) | Automatically clean up Docker resources on a schedule | [Link](../components/prunemate/README.md) |
-| [pump-it-up-tracker](https://github.com/spatterIight/pump-it-up-tracker) | Read-only web app for personal [Pump It Up](https://www.piugame.com/) score tracking | [Link](../components/piu_tracker/README.md) |
+| [pump-it-up-tracker](https://github.com/spatterIight/pump-it-up-tracker) | A score tracker for Pump It Up | [Link](../components/piu_tracker/README.md) |
 | [qBittorrent](https://www.qbittorrent.org/) | A BitTorrent client | [Link](../components/qbittorrent/README.md) |
 | [qui](https://getqui.com/) | A fast, modern web interface for qBittorrent | [Link](../components/qui/README.md) |
 | [RabbitMQ](https://www.rabbitmq.com/) | Message-broker which supports AMQP, STOMP, MQTT, etc. | [Link](../components/rabbitmq/README.md) |
